@@ -2,9 +2,6 @@
 
 <p>Ein n8n-Workflow, der Lohnabrechnungen automatisch aufteilt, einzeln verschlüsselt und an die richtigen Mitarbeitenden verschickt. Datenschutz steht an erster Stelle.</p>
 
-<p align="center">
-  <img src="docs/screenshots/01-workflow.png" width="800" alt="Workflow in n8n">
-</p>
 
 <h2>Auf einen Blick</h2>
 
