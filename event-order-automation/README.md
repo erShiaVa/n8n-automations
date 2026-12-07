@@ -2,10 +2,6 @@
 
 <p>Ein n8n-Workflow, der aus Event-Anfragen automatisch Angebotsentwürfe macht: Anfrage auslesen, Preis berechnen, Kunden anlegen, Angebot vorbereiten. Der Mensch prüft und entscheidet.</p>
 
-<p align="center">
-  <img src="docs/screenshots/01-workflow.png" width="800" alt="Workflow in n8n">
-</p>
-
 <h2>Auf einen Blick</h2>
 
 <table>
